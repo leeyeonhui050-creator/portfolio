@@ -56,6 +56,14 @@
     .tags { display:flex; flex-wrap:wrap; gap:8px; margin:18px 0 22px; }
     .tag { padding:5px 9px; border-radius:999px; background:var(--panel-2); color:#42645f; font-size:12px; }
     .project-links { display:flex; flex-wrap:wrap; gap:16px; margin-top:auto; padding-top:8px; font-size:14px; font-weight:700; }
+    .project-media { margin-top:24px; padding-top:22px; border-top:1px solid var(--line); }
+    .project-media h4 { margin:0 0 14px; font-size:16px; }
+    .media-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+    .media-item { min-width:0; }
+    .media-item p { margin:0 0 8px; color:var(--muted); font-size:13px; font-weight:700; }
+    .media-item video, .media-item img { display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:12px; background:#17201f; }
+    .media-item video { aspect-ratio:16 / 9; object-fit:contain; }
+    .media-item img { object-fit:contain; }
     .text-link { color:var(--accent); }
     .two-col { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
     .info { padding:24px; border:1px solid var(--line); border-radius:16px; background:var(--panel); }
@@ -78,6 +86,7 @@
       .nav-links { gap:12px; font-size:12px; }
       .hero { padding:72px 0 60px; }
       .projects, .two-col, .stack { grid-template-columns:1fr; }
+      .media-grid { grid-template-columns:1fr; }
       .project.featured { grid-column:auto; }
       .section-head { display:block; }
       .section-note { margin-top:8px; }
@@ -140,6 +149,36 @@
               <a class="text-link" href="https://mov-phi.vercel.app/" target="_blank" rel="noreferrer">Live Demo ↗</a>
               <a class="text-link" href="https://github.com/leeyeonhui050-creator/mov" target="_blank" rel="noreferrer">Source Code ↗</a>
               <a class="text-link" href="https://github.com/leeyeonhui050-creator/mov/blob/main/README.md" target="_blank" rel="noreferrer">README.md ↗</a>
+            </div>
+            <div class="project-media">
+              <h4>실행 화면 및 기능 시연</h4>
+              <div class="media-grid">
+                <div class="media-item">
+                  <p>리뷰 화면 시연 영상</p>
+                  <video controls playsinline preload="metadata">
+                    <source src="img/mov/모브_리뷰.mp4" type="video/mp4">
+                    브라우저에서 동영상을 재생할 수 없습니다.
+                  </video>
+                </div>
+                <div class="media-item">
+                  <p>리뷰 화면 미리보기</p>
+                  <img src="img/mov/모브_리뷰.gif" alt="MOV 웹사이트 리뷰 화면 시연 GIF" loading="lazy">
+                </div>
+                <div class="media-item">
+                  <p>상담 신청 오류 상황</p>
+                  <video controls playsinline preload="metadata">
+                    <source src="img/mov/모브_신청_오류.mp4" type="video/mp4">
+                    브라우저에서 동영상을 재생할 수 없습니다.
+                  </video>
+                </div>
+                <div class="media-item">
+                  <p>상담 신청 수정 후 확인</p>
+                  <video controls playsinline preload="metadata">
+                    <source src="img/mov/모브_신청_해결.mp4" type="video/mp4">
+                    브라우저에서 동영상을 재생할 수 없습니다.
+                  </video>
+                </div>
+              </div>
             </div>
           </article>
 
