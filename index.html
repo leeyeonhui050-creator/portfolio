@@ -50,6 +50,7 @@
     .projects { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
     .project { display:flex; flex-direction:column; min-height:290px; padding:26px; border:1px solid var(--line); border-radius:18px; background:var(--panel); box-shadow:0 5px 18px rgba(38,50,56,.035); }
     .project.featured { grid-column:1 / -1; min-height:320px; background:linear-gradient(135deg,#e8f1ee,#ffffff 76%); }
+    .project.mov-featured { grid-column:1 / -1; }
     .project-top { display:flex; justify-content:space-between; gap:12px; color:var(--accent); font-size:12px; font-weight:800; letter-spacing:.1em; }
     .project h3 { margin:20px 0 8px; font-size:26px; letter-spacing:-.03em; }
     .project p { margin:0; color:var(--muted); }
@@ -63,6 +64,9 @@
     .media-item p { margin:0 0 8px; color:var(--muted); font-size:13px; font-weight:700; }
     .media-item video, .media-item img { display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:12px; background:#17201f; }
     .media-item video { aspect-ratio:16 / 9; object-fit:contain; }
+    .media-primary { max-width:900px; margin-bottom:18px; }
+    .media-primary p { font-size:14px; }
+    .media-primary video { max-height:520px; }
     .media-item img { object-fit:contain; }
     .text-link { color:var(--accent); }
     .two-col { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
@@ -138,7 +142,7 @@
             </div>
           </article>
 
-          <article class="project">
+          <article class="project mov-featured">
             <div class="project-top"><span>02 / WEB SERVICE</span><span>BRAND · FORM</span></div>
             <h3>MOV — Personal Style Consulting</h3>
             <p>브랜드와 개인 스타일 컨설팅을 소개하는 웹사이트입니다. 재사용할 수 있는 화면 구성 요소와 모바일 메뉴·팝업을 만들고, 상담 신청 폼을 Google Apps Script와 Google Sheets에 연결했습니다.</p>
@@ -151,19 +155,15 @@
               <a class="text-link" href="https://github.com/leeyeonhui050-creator/mov/blob/main/README.md" target="_blank" rel="noreferrer">README.md ↗</a>
             </div>
             <div class="project-media">
-              <h4>실행 화면 및 기능 시연</h4>
+              <h4>실행 화면 및 오류 수정 과정</h4>
+              <div class="media-item media-primary">
+                <p>대표 시연 · MOV 리뷰 화면</p>
+                <video controls playsinline preload="metadata">
+                  <source src="img/mov/모브_리뷰.mp4" type="video/mp4">
+                  브라우저에서 동영상을 재생할 수 없습니다.
+                </video>
+              </div>
               <div class="media-grid">
-                <div class="media-item">
-                  <p>리뷰 화면 시연 영상</p>
-                  <video controls playsinline preload="metadata">
-                    <source src="img/mov/모브_리뷰.mp4" type="video/mp4">
-                    브라우저에서 동영상을 재생할 수 없습니다.
-                  </video>
-                </div>
-                <div class="media-item">
-                  <p>리뷰 화면 미리보기</p>
-                  <img src="img/mov/모브_리뷰.gif" alt="MOV 웹사이트 리뷰 화면 시연 GIF" loading="lazy">
-                </div>
                 <div class="media-item">
                   <p>상담 신청 오류 상황</p>
                   <video controls playsinline preload="metadata">
@@ -172,7 +172,7 @@
                   </video>
                 </div>
                 <div class="media-item">
-                  <p>상담 신청 수정 후 확인</p>
+                  <p>수정 후 상담 신청 확인</p>
                   <video controls playsinline preload="metadata">
                     <source src="img/mov/모브_신청_해결.mp4" type="video/mp4">
                     브라우저에서 동영상을 재생할 수 없습니다.
